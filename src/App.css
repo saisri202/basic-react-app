@@ -1,0 +1,18 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 80px;
+}
+
+h1 {
+  color: purple;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: purple;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
